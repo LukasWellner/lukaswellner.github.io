@@ -86,10 +86,10 @@
   /* Opening */
   .opening { padding: 4rem 0 4.25rem; scroll-margin-top: var(--head-h); }
   .opening .wrap { display: grid; grid-template-columns: var(--label) minmax(0, 1fr); column-gap: var(--gap); align-items: start; }
-  .portrait { width: 100%; aspect-ratio: 963 / 1365; background-color: var(--wash); background-size: cover; background-position: center; border-radius: 3px; margin-top: 0.5rem; }
+  .portrait { width: 100%; aspect-ratio: 963 / 1365; background-color: var(--wash); background-size: cover; background-position: center; border-radius: 3px; margin-top: 1.45rem; }
   /* page title for screen readers and search engines, not shown */
   .sr-name { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  .bio { max-width: 43rem; padding-top: 3rem; }
+  .bio { max-width: 43rem; padding-top: 1rem; }
   .now { max-width: 43rem; margin-top: 1.6rem; padding-top: 1.3rem; border-top: 1px solid var(--rule); }
   .now-title { font-family: var(--sans); font-weight: 500; font-size: 1rem; line-height: 1.6; color: var(--ink); margin: 0 0 0.3rem; }
   .now-title span { font-weight: 400; color: var(--muted); margin-left: 0.4rem; }
@@ -139,7 +139,7 @@
 
   @media (max-width: 760px) {
     body { font-size: 1.03rem; }
-    .bio { padding-top: 1.25rem; }
+    .bio { padding-top: 0.4rem; }
     .band { padding: 2.6rem 0; }
     .band .wrap, .opening .wrap { grid-template-columns: minmax(0, 1fr); }
     .band-side { position: static; margin-bottom: 1.3rem; }
